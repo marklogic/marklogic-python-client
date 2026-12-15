@@ -15,6 +15,11 @@
             "kind": "execute"
         },
         {
+            "privilege-name": "any-uri",
+            "action": "http://marklogic.com/xdmp/privileges/any-uri",
+            "kind": "execute"
+        },
+        {
             "privilege-name": "xdbc:eval",
             "action": "http://marklogic.com/xdmp/privileges/xdbc-eval",
             "kind": "execute"
@@ -23,6 +28,11 @@
             "privilege-name": "xdbc:invoke",
             "action": "http://marklogic.com/xdmp/privileges/xdbc-invoke",
             "kind": "execute"
+        },
+        {
+        "privilege-name": "xdmp-invoke",
+        "action": "http://marklogic.com/xdmp/privileges/xdmp-invoke",
+        "kind": "execute"
         }
     ]
 }

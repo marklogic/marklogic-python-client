@@ -1,6 +1,6 @@
 To try this out locally:
 
-- Use Python 3.9 or higher; [pyenv](https://github.com/pyenv/pyenv#installation) is recommended for installing and managing Python versions. 
+- Use Python 3.13 or higher; [pyenv](https://github.com/pyenv/pyenv#installation) is recommended for installing and managing Python versions. 
 - [Install poetry](https://python-poetry.org/docs/)
 - `python -m venv .venv` to [create a virtual environment](https://docs.python.org/3/library/venv.html).
 - `source .venv/bin/activate` to use that virtual environment.
@@ -18,11 +18,22 @@ You can also get additional information at
 [these instructions](https://www.pythoncheatsheet.org/blog/python-projects-with-poetry-and-vscode-part-1) 
 for getting setup in VSCode with linting and formatting enabled.
 
+## Building the distribution files
+
+From the project root, run:
+
+    python build_distributions.py
+
+This creates the wheel, source distribution, and standalone SPDX SBOM in `dist/`. To write them to a different directory,
+pass it with `--output`:
+
+    python build_distributions.py --output <directory>
+
 ## Running the tests
 
 Before running any tests, first deploy the test application:
 
-- Use Java 8 or higher
+- Use Java 17
 - `cd test-app`
 - Create a file named `gradle-local.properties` and add `mlPassword=` to it, with the value of the property being
 your admin user's password.
